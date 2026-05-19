@@ -7,7 +7,7 @@ const shop = () => {
   return (
     <div className='shop'>
       <div className='shopTitle'>
-        <h1>SidKart</h1>
+        <h1>RoyKart</h1>
       </div>
       <div className="products">
         {""}
